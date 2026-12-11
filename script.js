@@ -33,7 +33,7 @@ const BROAD_SHOWCASES = [
       { src: "assets/img/kitchen-wide.jpg", cap: "Кухня" },
       { src: "assets/img/homemade-feast.jpg", cap: "Домашнее застолье в усадьбе" },
       { src: "assets/img/stove-evening.jpg", cap: "Вечернее тепло у печи" },
-      { src: "assets/img/lamp-cozy.jpg", cap: "Тёплый вечерний свет в срубе" },
+      { src: "assets/img/lamp-cozy.jpg", cap: "Тёплый вечерний свет в доме" },
       { src: "assets/img/bath-wide.jpg", cap: "Санузел" },
       { src: "assets/img/room-woodwall-bed.jpg", cap: "Интерьер дома" },
       { src: "assets/img/lounge-full-angle.jpg", cap: "У камина" },
@@ -43,7 +43,7 @@ const BROAD_SHOWCASES = [
       { src: "assets/img/kitchen-table.jpg", cap: "Обеденный стол" },
       { src: "assets/img/bath-bright.jpg", cap: "Душевая и санузел" },
       { src: "assets/img/winter-mug-window.jpg", cap: "Тёплый напиток у зимнего окна" },
-      { src: "assets/img/room-bed-vertical.jpg", cap: "Интерьер сруба" },
+      { src: "assets/img/room-bed-vertical.jpg", cap: "Уютный деревянный интерьер" },
     ],
   },
   {
